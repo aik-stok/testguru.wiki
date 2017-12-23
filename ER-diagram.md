@@ -1,1 +1,1 @@
-![](https://lh3.google.com/u/0/d/1YJgF2o-WHITMu6GVxdHe0Yf95NkPNGKM=w2560-h1326-iv1)
+`[url=https://ibb.co/bLmEx6][img]https://thumb.ibb.co/bLmEx6/ER_Diagram.jpg[/img][/url]`
