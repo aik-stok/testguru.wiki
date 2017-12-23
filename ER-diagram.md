@@ -1,1 +1,1 @@
-`[url=https://ibb.co/bLmEx6][img]https://thumb.ibb.co/bLmEx6/ER_Diagram.jpg[/img][/url]`
+![](https://preview.ibb.co/myTSH6/ER_Diagram.jpg)
