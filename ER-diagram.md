@@ -1,1 +1,1 @@
-![](http://preview.ibb.co/nwwnKm/ER_Diagram_3.jp)
+![](http://preview.ibb.co/nwwnKm/ER_Diagram_3.jpg)
